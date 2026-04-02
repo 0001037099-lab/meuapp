@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Login</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- LOGIN -->
+<div class="container" id="loginTela">
+  <h2>Entrar</h2>
+
+  <input id="loginUsuario" placeholder="Usuário">
+  <input id="loginSenha" type="password" placeholder="Senha">
+
+  <button onclick="login()">Entrar</button>
+
+  <p id="msgLogin"></p>
+
+  <p class="link" onclick="mostrarCadastro()">Não tem conta? Cadastre-se</p>
+</div>
+
+<!-- CADASTRO -->
+<div class="container" id="cadastroTela" style="display:none;">
+  <h2>Criar conta</h2>
+
+  <input id="cadUsuario" placeholder="Usuário">
+  <input id="cadEmail" placeholder="Email">
+  <input id="cadSenha" type="password" placeholder="Senha">
+  <input id="cadConfirmar" type="password" placeholder="Confirmar senha">
+
+  <button onclick="cadastrar()">Cadastrar</button>
+
+  <p id="msgCadastro"></p>
+
+  <p class="link" onclick="mostrarLogin()">Já tem conta? Voltar</p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
